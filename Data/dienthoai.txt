@@ -1,0 +1,2 @@
+DT1|XiaoMi|XiaoMI|15000000|4|16gb
+DT2|Iphone 7|Iphone|6000000|96|8gb
